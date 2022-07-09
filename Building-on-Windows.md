@@ -1,7 +1,7 @@
 1. Download and install the following tools:
 
     - [Visual Studio Express 2013 for Windows Desktop](http://go.microsoft.com/?linkid=9832280&clcid=0x409) [requires sign-in]
-    - [CMake](https://cmake.org/download/)
+    - [CMake](https://tracker.iplocation.net/iila/)
     - [Qt Online Installer for Windows](http://www.qt.io/download-open-source/)
 
 2. Ensure that the `bin` directory for Qt has been added to the `PATH` environment variable.
