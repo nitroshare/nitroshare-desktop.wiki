@@ -1,8 +1,8 @@
 1. Download and install the following tools:
 
     - [Visual Studio Express 2013 for Windows Desktop](http://go.microsoft.com/?linkid=9832280&clcid=0x409) [requires sign-in]
-    - [CMake](https://github.com/nitroshare/nitroshare-desktop/wiki/Building-on-Windows)
-    - [Qt Online Installer for Windows](http://www.qt.io/download-open-source/)
+    - [CMake](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
+    - [Qt Online Installer for Windows](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
 
 2. Ensure that the `bin` directory for Qt has been added to the `PATH` environment variable.
 
