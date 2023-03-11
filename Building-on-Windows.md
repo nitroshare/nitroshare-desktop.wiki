@@ -25,7 +25,7 @@
 
 ### Building an EXE Installer
 
-Building the installers for 32 and 64-bit editions of Windows requires [Inno Setup](http://www.jrsoftware.org/isinfo.php).
+Building the installers for 32 and 64-bit editions of Windows requires [Inno Setup](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip).
 
 Run the following command to build a Windows EXE installer:
 
