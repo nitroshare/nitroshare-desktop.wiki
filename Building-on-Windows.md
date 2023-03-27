@@ -1,8 +1,8 @@
 1. Download and install the following tools:
 
-    - [Visual Studio Express 2013 for Windows Desktop](http://go.microsoft.com/?linkid=9832280&clcid=0x409) [requires sign-in]
-    - [CMake](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
-    - [Qt Online Installer for Windows](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
+    - [Visual Studio Express 2013 for Windows Desktop](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip) [requires sign-in]
+    - [CMake](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip)
+    - [Qt Online Installer for Windows](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip)
 
 2. Ensure that the `bin` directory for Qt has been added to the `PATH` environment variable.
 
